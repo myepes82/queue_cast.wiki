@@ -1,4 +1,4 @@
-![QUEUE_CAST - LOGO](https://drive.google.com/file/d/1HGEQBw7ZSGmz-nREi6JyvsMzGJWlvKCl/view?usp=sharing)
+![QUEUE_CAST - LOGO](https://drive.google.com/u/0/drive-viewer/AKGpihYJs1DhgGwCrqeI1zIbcw3eg5ac3t4vCKJ23iXS8xtzmsKWPXCXTXhqJIVGCQfbJGFhJIjsnmINypjxTbFGkobhpyrhV-KPt5g=s2560)
 # QueueCast 
 
 QueueCast is a general-purpose WebSocket (WS) server developed in Golang using standard libraries such as `http`, `websocket`, and `gzip`. The server is designed to handle client requests following the publisher/subscriber model. It features event filtering by topics, supports event persistence, and offers additional functionalities to enhance the overall experience.
