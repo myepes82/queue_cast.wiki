@@ -1,4 +1,4 @@
-![QueueCast Logo](https://i.imgur.com/pYwDBQd.jpg)
+![QueueCast Logo](https://i.imgur.com/opIWqVk.png)
 
 # QueueCast 
 
