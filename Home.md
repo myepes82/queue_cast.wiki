@@ -11,4 +11,4 @@ QueueCast is a general-purpose WebSocket (WS) server developed in Golang using s
 - **Event Persistence**: QueueCast supports event persistence, ensuring that events are not lost and can be retrieved when needed.
 - **Standard Libraries**: Built using Golang's standard libraries (`http`, `websocket`, and `gzip`), ensuring performance and reliability.
 
-<img src="https://github.com/myepes82/queue_cast/blob/main/assets/connection_process.png" alt="QueueCast Logo" width="200"/>
+<img src="https://github.com/myepes82/queue_cast/blob/main/assets/connection_process.png" alt="QueueCast connection process"/>
